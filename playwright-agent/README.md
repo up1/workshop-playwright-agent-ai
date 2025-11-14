@@ -30,3 +30,22 @@ test.describe('Test group', () => {
   });
 });
 ```
+
+## 4. Planner mode
+* Add file `seed.spec.ts` to context
+```
+Generate a test plan for buy 2 americano from https://seleniumbase.io/coffee/
+and go to cart and checkout with name and email
+
+finally save test plan to file demo-plan.md in specs folder
+```
+
+## 5. Generator mode :: create test case from plan
+```
+Generate test case of ....
+```
+
+## 6. Healer mode :: fix test case
+```
+fix test case
+```
